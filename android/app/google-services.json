@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "155835764855",
+    "firebase_url": "https://chatmateai-official-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "chatmateai-official",
+    "storage_bucket": "chatmateai-official.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155835764855:android:c0b5ab61deed584e19b672",
+        "android_client_info": {
+          "package_name": "com.chatmate.ai.chat_mate_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFhnJldXGyf5RswTcu8v2X10hXIs-JjUE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
